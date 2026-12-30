@@ -31,6 +31,8 @@ C'est à faire une seule fois : les mises à jour s'installent ensuite toutes se
 
 ### Linux
 
+Merci à Maxwell pour la version Linux !
+
 AppImage : rendre le fichier exécutable (clic droit > Propriétés, ou `chmod +x Horizon.AppImage`), puis le lancer. Sur Ubuntu, il faut parfois installer `libfuse2` (`libfuse2t64` depuis Ubuntu 24.04).
 
 .deb : `sudo apt install ./Horizon.deb`
