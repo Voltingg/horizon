@@ -5,11 +5,37 @@ Attention: Ce projet est indépendant. Il n'est ni affilié à BlablaFantasy, ni
 
 ## Installer
 
-**[Télécharger Horizon](https://github.com/Voltingg/horizon/releases/latest/download/Horizon-Setup.exe)** (dernière version, Windows)
+| Système | Téléchargement | Mises à jour |
+| --- | --- | --- |
+| Windows | **[Horizon-Setup.exe](https://github.com/Voltingg/horizon/releases/latest/download/Horizon-Setup.exe)** | automatiques |
+| Mac à puce Apple (M1 et suivants) | **[Horizon-Mac.dmg](https://github.com/Voltingg/horizon/releases/latest/download/Horizon-Mac.dmg)** | automatiques |
+| Mac à processeur Intel | **[Horizon-Mac-Intel.dmg](https://github.com/Voltingg/horizon/releases/latest/download/Horizon-Mac-Intel.dmg)** | automatiques |
+| Linux (toutes distributions) | **[Horizon.AppImage](https://github.com/Voltingg/horizon/releases/latest/download/Horizon.AppImage)** | automatiques |
+| Linux (Debian, Ubuntu) | **[Horizon.deb](https://github.com/Voltingg/horizon/releases/latest/download/Horizon.deb)** | automatiques, avec votre mot de passe |
 
-Lancer le fichier téléchargé : l'installation se fait pour l'utilisateur, sans droits administrateur. Les versions précédentes et leurs notes sont dans les [releases](https://github.com/Voltingg/horizon/releases).
+Les versions précédentes et leurs notes sont dans les [releases](https://github.com/Voltingg/horizon/releases).
 
-Horizon se met ensuite à jour tout seul : à chaque lancement, il vérifie la dernière version publiée ici et l'installe.
+### Windows
+
+Lancer le fichier téléchargé : l'installation se fait pour l'utilisateur, sans droits administrateur. Windows peut afficher un avertissement, [voir plus bas](#-windows-a-protégé-votre-ordinateur-).
+
+### Mac
+
+macOS 13 ou plus récent. Pour savoir quel fichier prendre : menu Pomme > À propos de ce Mac, ligne « Puce » (Apple) ou « Processeur » (Intel).
+
+1. Ouvrir le fichier téléchargé et glisser Horizon dans le dossier **Applications** (les mises à jour automatiques en ont besoin).
+2. Lancer Horizon : macOS refuse de l'ouvrir, car il ne peut pas vérifier son auteur. Fermer ce message.
+3. Ouvrir **Réglages Système > Confidentialité et sécurité**, descendre jusqu'à Horizon et cliquer sur **Ouvrir quand même**.
+
+C'est à faire une seule fois : les mises à jour s'installent ensuite toutes seules, sans avertissement. La raison est la même que sous Windows : la signature reconnue par Apple est payante.
+
+### Linux
+
+AppImage : rendre le fichier exécutable (clic droit > Propriétés, ou `chmod +x Horizon.AppImage`), puis le lancer. Sur Ubuntu, il faut parfois installer `libfuse2` (`libfuse2t64` depuis Ubuntu 24.04).
+
+.deb : `sudo apt install ./Horizon.deb`
+
+Sous Wayland, Horizon passe par XWayland, présent sur presque toutes les distributions.
 
 ## « Windows a protégé votre ordinateur »
 
