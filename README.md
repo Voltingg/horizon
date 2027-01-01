@@ -21,11 +21,13 @@ Lancer le fichier téléchargé : l'installation se fait pour l'utilisateur, san
 
 ### Mac
 
-macOS 13 ou plus récent. Pour savoir quel fichier prendre : menu Pomme > À propos de ce Mac, ligne « Puce » (Apple) ou « Processeur » (Intel).
+macOS 13 ou plus récent, ou macOS 12 (Monterey) sur un Mac Intel. Pour savoir quel fichier prendre : menu Pomme > À propos de ce Mac, ligne « Puce » (Apple) ou « Processeur » (Intel).
 
 1. Ouvrir le fichier téléchargé et glisser Horizon dans le dossier **Applications** (les mises à jour automatiques en ont besoin).
 2. Lancer Horizon : macOS refuse de l'ouvrir, car il ne peut pas vérifier son auteur. Fermer ce message.
 3. Ouvrir **Réglages Système > Confidentialité et sécurité**, descendre jusqu'à Horizon et cliquer sur **Ouvrir quand même**.
+
+Sous macOS 12 : clic droit sur Horizon > **Ouvrir**, puis encore **Ouvrir**, à la place des étapes 2 et 3.
 
 C'est à faire une seule fois : les mises à jour s'installent ensuite toutes seules, sans avertissement. La raison est la même que sous Windows : la signature reconnue par Apple est payante.
 
